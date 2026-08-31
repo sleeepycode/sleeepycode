@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hello!
 
-<!--
-**sleeepycode/sleeepycode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in Python backend development, SRE and DevOps.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Django / FastAPI
+- PostgreSQL
+- Git
+- Docker / Docker Compose
+- GitHub Actions
+- Prometheus / Grafana
+- Redis / Elasticsearch
+
+## What I'm working on
+
+Currently improving my Python, backend development,
+Linux and SRE fundamentals.
+
+## Experience
+
+- Backend development in university team projects
+- REST API and database development
+- Dockerized multi-service applications
+- CI workflows with GitHub Actions
+- Monitoring with Prometheus and Grafana
+- Team hackathon experience
